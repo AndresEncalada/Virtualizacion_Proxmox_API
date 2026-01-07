@@ -1,0 +1,2 @@
+ejecutar en la TERMINAL:
+pip install flask psycopg2-binary flask-cors python-dotenv
